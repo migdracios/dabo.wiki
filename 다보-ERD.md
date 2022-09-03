@@ -1,5 +1,6 @@
 # 다보 ERD
 ---
+![dabo](https://user-images.githubusercontent.com/97969957/188261375-1ff13582-352d-49f5-b929-538b5ab90944.png)
 
 ## 구성 브레인스토밍
 
